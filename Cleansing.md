@@ -20,4 +20,8 @@ Dummy codingmore catefories
 dummy.data.frame(df, sep="_")
 
 https://stackoverflow.com/questions/16200241/recode-categorical-factor-with-n-categories-into-n-binary-columns
+###################################
+Deciling
+http://dni-institute.in/blogs/model-validation-using-r-german-credit-data/
+
 
