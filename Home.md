@@ -1,10 +1,3 @@
-Hi, I am Varun
-
-outlier in  - Transform Value
-factor all variables
-cart usi r 
-
-
 library(rpart)  
 fit = rpart(Price ~ Mileage + Type + Country, data = cu.summary)
 
