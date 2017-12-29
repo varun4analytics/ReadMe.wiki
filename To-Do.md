@@ -1,34 +1,3 @@
-Fill Rate Code
---------------
-1. Data quality check All the tables that are Important
-2. Make sure # are correct from all tables (all final variables)
-3. Excel with Data dictionary, Imp variable (e..g fill rate, zero rate)
-4.Ind age is there, 
-
-5. Question about variables, next time,mean,min,std for each variable
-6. Short list fields from each tables; Fil rate
-7. fill rate, null rate,zero rate for each original tables####
-
-Basic tables folder,
-fact tables
-merge logic, r code, 
-
-R scripts from scratch --- for aggregation of fees analytics
-
-problem with age as 0,make a comment####
-
-
-Action Items
-------------
-1. Transform Fee Account Master at "Current Level" .a)Subset b)Renamec)Merge (This is the Base)
-2. Import all 15 tables; Fill rate for each a)Total Count b)# of records c)Null rate = a-b d) Zero rate
-3. Sample of Accounts; a) Get Info from each table b) See duplicates c) Merge Logic d)Check current master has any issues
-4. Merge all tables using base as step1
-5. Fill rate for all variables; a)Numeric - Count/Missing/Measure of central tendency b) Categorical - Count/Missing by level
-6. Drop fill rate less than 75%
-7. Folder for all
-
-
 #########################################
 final_missing_graph <- as.data.frame(final)
 drop_names <-c("hours_category",
