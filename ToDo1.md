@@ -22,3 +22,13 @@ toc()
 toc()
 
 ########################
+
+run type =2 edit,
+
+Pairwise association.
+Category association,
+Catery with numeric,
+Predictive both
+
+
+History Data Later, DB2 access in a days
