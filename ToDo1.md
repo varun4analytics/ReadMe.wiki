@@ -1,34 +1,44 @@
-Monday ToDo
-------------
+# numeric & categorical
+# ordinal  as well as /Calculating distinct values***
 
-1. Complete Documentation on Fees Analytics Master File/Eventually expectinga PPT of 3-5 slides
-2. Run R code and see execution time total as well as component/Merge wise
-3. Subsetting the Main dataset 
-		a. Filter out Current = 0 Records
-		b. Filter out party key = null records
-4. Seperate exercise for Party Key (147K parties) for Client Modeling
-5. Identify is there any mechanism for Automating the data dictionary report using R
+*** Check can we apply categorical directly to model
+*** Drop variable if it has Code and Description both
+*** 
 
 
+Reducing Categorical Dimension
+------------------------------
 
-##########################
-install.packages("tictoc")
-library(tictoc)
-tic("total")
-tic("data generation")
-toc()
-tic("combining")
-toc()
-toc()
+1. Combine levels having frequency/Response Rate less than 5% of total observation
+2. Dummy Coding
+3. Anova 
+4. wrapper methods are forward feature selection, backward feature elimination, recursive feature elimination, etc
+5. Filter methods
+6. Step-wise Regression
+7. Random Forest
 
-########################
-
-run type =2 edit,
-
-Pairwise association.
-Category association,
-Catery with numeric,
-Predictive both
+Reducing Numeric Dimension
+--------------------------
+1. Pearson's Correlation
+2. Step-wise Regression
+3. wrapper methods are forward feature selection, backward feature elimination, recursive feature elimination, etc
+4. Filter methods
 
 
-History Data Later, DB2 access in a days
+
+
+http://r-statistics.co/Variable-Selection-and-Importance-With-R.html
+https://www.analyticsvidhya.com/blog/2016/12/introduction-to-feature-selection-methods-with-an-example-or-how-to-select-the-right-variables/
+
+
+https://www.packtpub.com/mapt/book/big_data_and_business_intelligence/9781783989065/1/ch01lvl1sec21/creating-dummies-for-categorical-variables
+https://machinelearningmastery.com/feature-selection-with-the-caret-r-package/
+https://stats.stackexchange.com/questions/108007/correlations-with-categorical-variables
+
+https://stats.stackexchange.com/questions/95212/improve-classification-with-many-categorical-variables
+https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
+https://stats.idre.ucla.edu/spss/whatstat/what-statistical-analysis-should-i-usestatistical-analyses-using-spss/
+
+
+
+
