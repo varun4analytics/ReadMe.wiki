@@ -41,4 +41,13 @@ https://stats.idre.ucla.edu/spss/whatstat/what-statistical-analysis-should-i-use
 
 
 
+boruta algorithm for dimension reduction using rit
+http://r-statistics.co/Variable-Selection-and-Importance-With-R.html
+https://www.analyticsvidhya.com/blog/2016/12/introduction-to-feature-selection-methods-with-an-example-or-how-to-select-the-right-variables/
+http://www.listendata.com/2015/06/simplest-dimensionality-reduction-with-r.html
 
+***Integer variables -> distinct count convert to factor
+std fee add derive in list
+*** Random Forest same type/groups of variables
+*** Redundancy (same type of variables) , variable correlating zero with everything
+*** Entropy/Variable clustering/Factor 
