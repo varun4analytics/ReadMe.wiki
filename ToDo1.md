@@ -1,3 +1,27 @@
+what is diff btw uit,sit,d92t
+
+user acceptance testing ?? 
+winp fresh record every day in ??
+db2 acces sthoiyugh d92t using credi-> ucr00 schema, ur00 reporting 
+
+1. Aop wip update very frequently, is it production ?
+
+3. 38+15 tables in Hadoop/Hive talk to Sai on this ?
+4. Connect R to Hive?
+5. write email/discuss  with sai to tables in Hive
+
+
+
+https://cran.rstudio.com/web/packages/randomForestExplainer/vignettes/randomForestExplainer.html
+
+https://datascience.stackexchange.com/questions/15301/boruta-feature-selection-in-r-with-custom-importance-xgboost-feature-importance
+https://discuss.analyticsvidhya.com/t/how-to-do-feature-selection-in-r-using-random-forest-for-classification-and-regression/8420/7
+
+https://github.com/LangilleLab/microbiome_helper/wiki/Random-Forest-Feature-Selection-Caution
+
+
+
+
 Reducing Categorical Dimension
 ------------------------------
 
