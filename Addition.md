@@ -1,28 +1,19 @@
 1. dont use c>s records for opportunity
 
-0. count summary , median could have added in eahc slide why slide 4
+##################Log Tranformation Explanation
+https://www.r-statistics.com/2013/05/log-transformations-for-skewed-and-wide-distributions-from-practical-data-science-with-r/
+http://rcompanion.org/handbook/I_12.html
 
-1. labels of each variable (8 cha max)
+Summary Slide 
+Variable Reduction /Generic slides for Random Forest 
+Random Forest generic slides, Other <5% Accumulation 
 
-2. y axis is log but box is raw mean ????, distribution itself in log 
+red dot in gain chart
 
-3. other fee  call small categories for displAY ,3 , 2, 3, sort by total fee ->
-
-Median , also in table
-
-5. correlation within erach decile -> pred vs actual
-
-6. high ,med,low -> distribution of indpt variables and average fee -> profile
-
-
-cross tab -> segments * indpt variables
-
-more top 500 crazy records for residual, two tabs negative and positive, account and consol column
+10~2.11, add columns  for excel
+-0.5 & 0.5 and delete ,flip it for excel
 
 
+Focus on Opportunity -> 
 
-
-
-
-
-
+***Main account :- Current and Opportunity Model later
