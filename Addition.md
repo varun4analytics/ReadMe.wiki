@@ -17,3 +17,10 @@ red dot in gain chart
 Focus on Opportunity -> 
 
 ***Main account :- Current and Opportunity Model later
+
+
+###############################
+Main Account with Sel vars
+Note of the #s in var selection
+selected variables slide-> keep var imp in top
+model : snapshot; change var name , remove residual column
