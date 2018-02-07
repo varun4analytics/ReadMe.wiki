@@ -11,9 +11,10 @@ https://stackoverflow.com/questions/5446426/calculate-correlation-for-more-than-
 
 ToDo
 ----
-1. summary slide
-2. dotted lines for all slides to segregate dots
-3. rename no. of parties as no. of primary owner, no. of sleeve to be added in to last two models
-4. total # of parties => and re run last two models
+1. Descriptive stats at overall 
+2. acct majr typ distrn
+3. defenition of each variable same slide
+
+6 models=> R code monday or tuesday
 5.Party Acct role -> distict parties-> Client Data Model
 6. Model to test (outoff sample)to see accuracy, Sayan will provide?
