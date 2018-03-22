@@ -13,4 +13,5 @@ func <- function(vector) {
   vr
 }
 
-
+x <- c(2,3)
+func1(x)
