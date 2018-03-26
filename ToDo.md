@@ -1,17 +1,16 @@
-http://r-statistics.co/Association-Mining-With-R.html
+df[['col2','col3']] = df[['col2','col3']].apply(pd.to_numeric)
 
-https://www.r-bloggers.com/association-rule-learning-and-the-apriori-algorithm/
+df.apply(pd.to_numeric, errors='ignore')  errors=coerce
 
-top products by custer, conform # of clusters, profileinh
+https://stackoverflow.com/questions/15891038/change-data-type-of-columns-in-pandas
 
-func <- function(vector) {
-  vr <- c()  
-  
-  for (i in 1:length(vector)) { 
-    vr[i] <- vector[i]+i
-  }
-  vr
-}
+https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.merge.html
 
-x <- c(2,3)
-func1(x)
+https://pandas.pydata.org/pandas-docs/stable/merging.html
+
+https://shiring.github.io/r_vs_python/2017/01/22/R_vs_Py_post
+
+https://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html
+
+https://gist.github.com/conormm/fd8b1980c28dd21cfaf6975c86c74d07
+
