@@ -14,3 +14,13 @@ https://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html
 
 https://gist.github.com/conormm/fd8b1980c28dd21cfaf6975c86c74d07
 
+
+each tree how many tree
+simple explanation of simple random forest
+nodesize 
+
+--------------------------------------------
+
+Deep Learning *** Python
+
+
