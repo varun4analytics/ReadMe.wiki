@@ -1,26 +1,12 @@
-df[['col2','col3']] = df[['col2','col3']].apply(pd.to_numeric)
 
-df.apply(pd.to_numeric, errors='ignore')  errors=coerce
+1. Send a mail to sridevi a) Marking WebEx Link b) Connect to mobile using "Call Me" option c) Share screen option
+2. Subset Data between 1M and 100 $ and build model for raw current Fee [For a practice perform log]
+	a) 10% above and below more interested
+	b) Build a story arount it
+3. Count above and below line 10%
 
-https://stackoverflow.com/questions/15891038/change-data-type-of-columns-in-pandas
+3. Time series for NIGO text 
+4. Business will share an excel file with 1 1/2 years of complaints data ~ 500 complaints
+	[defenition of complaint/Genunie Bank responsible , not responsible called as Feedback. Idea is to text mine & classify]
 
-https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.merge.html
-
-https://pandas.pydata.org/pandas-docs/stable/merging.html
-
-https://shiring.github.io/r_vs_python/2017/01/22/R_vs_Py_post
-
-https://pandas.pydata.org/pandas-docs/stable/comparison_with_r.html
-
-https://gist.github.com/conormm/fd8b1980c28dd21cfaf6975c86c74d07
-
-
-each tree how many tree
-simple explanation of simple random forest
-nodesize 
-
---------------------------------------------
-
-Deep Learning *** Python
-
-
+5. Akansha update by coming Friday
