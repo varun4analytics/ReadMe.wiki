@@ -1,12 +1,7 @@
+https://eight2late.wordpress.com/2017/07/11/a-gentle-introduction-to-logistic-regression-and-lasso-regularisation-using-r/
 
-1. Send a mail to sridevi a) Marking WebEx Link b) Connect to mobile using "Call Me" option c) Share screen option
-2. Subset Data between 1M and 100 $ and build model for raw current Fee [For a practice perform log]
-	a) 10% above and below more interested
-	b) Build a story arount it
-3. Count above and below line 10%
+reguralise binary model
 
-3. Time series for NIGO text 
-4. Business will share an excel file with 1 1/2 years of complaints data ~ 500 complaints
-	[defenition of complaint/Genunie Bank responsible , not responsible called as Feedback. Idea is to text mine & classify]
+all variables
 
-5. Akansha update by coming Friday
+univariate 80:20 rule
