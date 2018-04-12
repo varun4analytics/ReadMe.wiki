@@ -5,3 +5,16 @@ reguralise binary model
 all variables
 
 univariate 80:20 rule
+
+1. above and below -> ???,residual ??? 
+2. 15-30 will increase,
+3. How many leaf node,insights from Random Forest???
+ 
+
+
+
+
+
+
+
+
