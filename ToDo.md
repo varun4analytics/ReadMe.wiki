@@ -1,35 +1,48 @@
-https://eight2late.wordpress.com/2017/07/11/a-gentle-introduction-to-logistic-regression-and-lasso-regularisation-using-r/
+for (i in 1:5) { 
+    print(ggplot(df,aes(x,y))+geom_point()) 
+}
+########################################################################
+plotHistFunc <- function(x, na.rm = TRUE, ...) {
+  nm <- names(x)
+  for (i in seq_along(nm)) {
+print(ggplot(x,aes_string(x = nm[i])) + geom_histogram(alpha = .5,fill = "mediumseagreen")) }
+}
 
-reguralise binary model
+########################################################################
+#https://stats.stackexchange.com/questions/177129/ggplot-and-loops
 
-all variables
+set.seed(154)
+D <- data.frame(
+    x1 = runif(100),
+    x2 = rnorm(100)
+)
 
-univariate 80:20 rule
+library(ggplot2)
+plots <- list()
+for(nm in names(D)) {
+    plots[[nm]] <- ggplot(data=D) + geom_density(aes_string(x=nm))
+}
 
-1. above and below -> ???,residual ??? 
-2. 15-30 will increase,
-3. How many leaf node,insights from Random Forest???
- 
------------------------------------
-1. which tree to extract
+print(plots[["x1"]])
+print(plots[["x2"]])
 
-https://stats.stackexchange.com/questions/41443/how-to-actually-plot-a-sample-tree-from-randomforestgettree
-http://ugrad.stat.ubc.ca/R/library/randomForest/html/getTree.html
-https://stackoverflow.com/questions/21567893/extract-a-subset-of-tree-from-random-forest-model-for-prediction
-https://cran.rstudio.com/web/packages/randomForestExplainer/vignettes/randomForestExplainer.html
+########################################################################
+pp=ggplot(data, aes(x=(1:10), y=data[,1])) 
+for(i in 1:3){ 
+pp=pp+geom_line(aes(x, y), data = data.frame(x=1:10,y = data[,i]),lty=2) 
+} 
+print(pp) 
 
+#################################################
+http://dwoll.de/rexrepos/posts/diagCategorical.html
 
-2. Plotting
+http://rtutorialseries.blogspot.in/2010/02/r-tutorial-series-regression-with.html
 
-https://shiring.github.io/machine_learning/2017/03/16/rf_plot_ggraph
+http://rstatistics.net/variable-importance-of-predictors-that-contribute-most-significantly-to-a-response-variable-in-r/
 
+http://homepages.gac.edu/~anienow2/MCS_142/R/R-boxplot2.html
 
-3. above and below
-http://dni-institute.in/blogs/random-forest-using-r-step-by-step-tutorial/
+ggplot(aes(y = boxthis, x = f2, fill = f1), data = df) + geom_boxplot()
 
-
-
-
-
-
+https://stackoverflow.com/questions/14604439/plot-multiple-boxplot-in-one-graph
 
